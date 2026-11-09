@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Política de Privacidad — Pairs Flow</title>
+<title>Política de Privacidad — Memory Pairs Flow</title>
 <style>
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
          max-width: 760px; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #222; }
@@ -18,10 +18,10 @@
 </head>
 <body>
 <div class="lang"><a href="./en/">English version</a></div>
-<h1>Política de Privacidad — Pairs Flow</h1>
-<p class="meta">Última actualización: 22 de mayo de 2026</p>
+<h1>Política de Privacidad — Memory Pairs Flow</h1>
+<p class="meta">Última actualización: 9 de noviembre de 2026</p>
 
-<p>Esta política describe cómo la aplicación móvil <strong>Pairs Flow</strong> ("la app",
+<p>Esta política describe cómo la aplicación móvil <strong>Memory Pairs Flow</strong> (com.pairsflow.app) ("la app",
 "nosotros") recopila, usa y protege la información de sus usuarios. Al instalar y
 usar la app aceptas las prácticas descritas a continuación.</p>
 
@@ -52,9 +52,16 @@ según sus propias políticas:</p>
 <ul>
   <li><strong>Google Firebase</strong> (Analytics, Crashlytics, Cloud Messaging) —
     <a href="https://firebase.google.com/support/privacy">política</a>.</li>
-  <li><strong>Google AdMob</strong> — publicidad en la app. Puede usar el AAID para
-    mostrar anuncios personalizados.
+  <li><strong>Google AdMob</strong> (SDK autocertificado para Familias) — publicidad en la app.
+    Todas las solicitudes de anuncios se marcan como <em>dirigidas a niños</em>
+    (<code>tagForChildDirectedTreatment</code>) con clasificación máxima <strong>G</strong>,
+    por lo que <strong>no se muestran anuncios personalizados ni se hace seguimiento
+    publicitario</strong>.
     <a href="https://policies.google.com/technologies/ads">política</a>.</li>
+  <li><strong>Google Play Billing</strong> — compras dentro de la app (p. ej. "Sin anuncios").
+    El pago lo procesa Google Play; nosotros no recibimos datos de pago.</li>
+  <li><strong>Servicios de Juegos de Google Play</strong> — logros y marcadores, solo si el
+    usuario decide iniciar sesión en Play Juegos.</li>
   <li><strong>Notificaciones locales</strong> (flutter_local_notifications) — los
     recordatorios se programan en tu dispositivo, no se envían a servidores.</li>
 </ul>
@@ -73,10 +80,20 @@ según sus propias políticas:</p>
 <p>Ningún permiso accede a tu cámara, micrófono, contactos, fotos ni ubicación.</p>
 
 <h2>5. Menores de edad</h2>
-<p>Pairs Flow está pensado para todas las edades, incluyendo niños. Si la app se
-publica en la sección <em>Diseñado para familias</em> de Google Play, los anuncios
-servidos por AdMob serán filtrados como apropiados para niños y no se usará
-publicidad personalizada en menores de 13 años, conforme a COPPA y al RGPD-K.</p>
+<p>Memory Pairs Flow está pensado para todas las edades, incluyendo niños, y cumple la
+Política de Familias de Google Play, COPPA y el RGPD. En concreto:</p>
+<ul>
+  <li>Los anuncios se sirven exclusivamente con un SDK autocertificado para Familias,
+    configurados como dirigidos a niños, con contenido apto para todo público (G) y
+    <strong>sin publicidad personalizada ni basada en intereses</strong>.</li>
+  <li>El banner se muestra en una franja separada del juego y etiquetada claramente como
+    <strong>"Anuncio"</strong>, para que no se confunda con el contenido.</li>
+  <li>Los videos con recompensa son <strong>siempre opcionales</strong>: solo se reproducen
+    si el usuario pulsa un botón que dice "Ver anuncio".</li>
+  <li>No se muestran anuncios intersticiales ni anuncios que interrumpan la partida.</li>
+  <li>Las compras dentro de la app están identificadas como tales y requieren la
+    confirmación de Google Play (que puede protegerse con control parental).</li>
+</ul>
 <p>No solicitamos cuentas ni datos personales de niños.</p>
 
 <h2>6. Compartir datos</h2>
