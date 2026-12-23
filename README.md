@@ -1,17 +1,16 @@
-# Pairs Flow — Privacy Policy
+# Memory Pairs Flow — Privacy Policy
 
-Política de privacidad pública de la aplicación móvil **Pairs Flow**.
-
-Publicado vía GitHub Pages:
+Política de privacidad pública de la aplicación **Memory Pairs Flow**, publicada con GitHub Pages:
 
 - Español: https://juancaco10.github.io/pairs-flow-privacy/
 - English: https://juancaco10.github.io/pairs-flow-privacy/en/
+- Português: https://juancaco10.github.io/pairs-flow-privacy/pt/
 
-Usar la URL en español como **"URL de política de privacidad"** en Google Play
-Console → *Política → Política de privacidad*.
+En Google Play Console usar la dirección en español como **URL de la política de privacidad**.
+Para la URL de eliminación de datos: https://juancaco10.github.io/pairs-flow-privacy/#delete-data
 
 ## Cómo actualizar
 
-1. Editar `index.html` (ES) o `en/index.html` (EN).
-2. Actualizar la fecha "Última actualización" arriba.
-3. Commit + push a `main`. GitHub Pages republica automáticamente en 1–2 min.
+1. Editar los tres idiomas: `index.html` (ES), `en/index.html` y `pt/index.html`.
+2. Actualizar la fecha en los tres.
+3. Commit y push a `main`. GitHub Pages publica en 1 o 2 minutos.
